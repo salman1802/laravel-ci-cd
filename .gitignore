@@ -13,4 +13,8 @@ npm-debug.log
 yarn-error.log
 /.fleet
 /.idea
-config.bat
+
+# Env / secrets
+.env
+.env.*
+!.env.example
